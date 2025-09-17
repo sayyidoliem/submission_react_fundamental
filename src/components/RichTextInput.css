@@ -1,0 +1,33 @@
+.rt-input {
+  min-height: 160px;
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  line-height: 1.6;
+  background: #fff;
+  outline: none;
+}
+.rt-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+.rt-input:empty:before {
+  content: attr(data-placeholder);
+  color: #94a3b8;
+  pointer-events: none;
+}
+.rt-input strong {
+  font-weight: 700;
+}
+.rt-input em {
+  font-style: italic;
+}
+.rt-input u {
+  text-decoration: underline;
+}
+.rt-input code {
+  background: #f1f5f9;
+  border-radius: 4px;
+  padding: 0 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
